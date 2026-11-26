@@ -1,0 +1,6 @@
+{
+  "versionCode": 28,
+  "versionName": "1.0.28",
+  "apkUrl": "https://raw.githubusercontent.com/nnumanjanov16121999-netizen/uniep-darslar/main/UNIEP-Darslar-1.0.28.apk",
+  "notes": "Ilova 1.0.28: ForegroundServiceDidNotStartInTimeException qulashi tuzatildi"
+}
